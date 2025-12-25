@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dateSelectFragment">
+
+    <fragment
+        android:id="@+id/dateSelectFragment"
+        android:name="com.example.tasknotesapp.DateSelectFragment"
+        android:label="DateSelectFragment">
+        <action
+            android:id="@+id/action_dateSelectFragment_to_taskListFragment"
+            app:destination="@id/taskListFragment" />
+        <action
+            android:id="@+id/action_dateSelectFragment_to_noteListFragment"
+            app:destination="@id/noteListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/taskListFragment"
+        android:name="com.example.tasknotesapp.TaskListFragment"
+        android:label="TaskListFragment">
+        <action
+            android:id="@+id/action_taskListFragment_to_newTaskFragment"
+            app:destination="@id/newTaskFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/newTaskFragment"
+        android:name="com.example.tasknotesapp.NewTaskFragment"
+        android:label="NewTaskFragment" />
+
+    <fragment
+        android:id="@+id/noteListFragment"
+        android:name="com.example.tasknotesapp.NoteListFragment"
+        android:label="NoteListFragment">
+        <action
+            android:id="@+id/action_noteListFragment_to_newNoteFragment"
+            app:destination="@id/newNoteFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/newNoteFragment"
+        android:name="com.example.tasknotesapp.NewNoteFragment"
+        android:label="NewNoteFragment" />
+
+</navigation>
